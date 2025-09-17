@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Structures and Algorithms</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 2em;
+        }
+
+        #result {
+            margin-top: 1em;
+            white-space: pre-wrap;
+            background: #f9f9f9;
+            padding: 1em;
+            border-radius: 5px;
+        }
+
+        label,
+        input,
+        button {
+            font-size: 1em;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- SECTION A -->
+    <h1>SECTION A</h1>
+    <!-- QUESTION 1 -->
+    <h2>Strings</h2>
+    <p>Strings are sequences of characters used to represent text. They are one of the most commonly used data types in
+        programming.</p>
+    <ul>
+        <li>charAt(index): are strings that returns the character at the specified index.</li>
+
+        <li>length: are strings that returns the length of the string.</li>
+
+        <li>toLowerCase(): are strings that converts all characters in the string to lowercase.</li>
+
+        <li>toUpperCase(): are strings that converts all characters in the string to uppercase.</li>
+
+        <li>trim(): are strings that removes whitespace from both ends of the string.</li>
+    </ul>
+    <hr style="margin:2em 0;">
+    <!-- QUESTION 2 -->
+    <h2>Arrays</h2>
+    <p>Arrays are used to store multiple values in a single variable.</p>
+    <ul>
+        <li>push(element): Adds a new element to the end of the array.</li>
+        <li>pop(): Removes the last element from the array and returns it.</li>
+        <li>shift(): Removes the first element from the array and returns it.</li>
+        <li>unshift(element): Adds a new element to the beginning of the array.</li>
+        <li>splice(start, deleteCount, item1, item2, ...): Changes the contents of an array by removing or replacing
+            existing elements and/or adding new elements in place.</li>
+    </ul>
+    <hr style="margin:2em 0;">
+
+    <!-- SECTION B -->
+    <!-- QUESTION 1 -->
+    <h1>PDC and NID Checker</h1>
+    <label for="numberInput">Enter a number (1-100): </label>
+    <input type="number" id="numberInput" min="1" max="100">
+    <br>
+    <br>
+    <button onclick="checkPdcNid()">Check</button>
+    <div id="result"></div>
+
+    <hr style="margin:2em 0;">
+
+    <!-- QUESTION 2 -->
+    <h1>Factorial Calculator</h1>
+    <label for="factorialInput">Enter a positive integer: </label>
+    <input type="number" id="factorialInput" min="0">
+    <br>
+    <br>
+    <button onclick="showFactorial()">Calculate Factorial</button>
+    <div id="factorialResult"></div>
+    <hr style="margin:2em 0;">
+
+    <!-- QUESTION 3 -->
+    <h1>Sum Factorial Calculator</h1>
+    <label for="sumFactorialInput">Enter a positive integer: </label>
+    <input type="number" id="sumFactorialInput" min="0">
+    <br>
+    <br>
+    <button onclick="showSumFactorial()">Calculate Sum Factorial</button>
+    <div id="sumFactorialResult"></div>
+    <hr style="margin:2em 0;">
+
+    <!-- QUESTION 4 -->
+    <h1>Arrange Noodles in Cartons</h1>
+    <label for="cartonInput">Number of cartons (x): </label>
+    <input type="number" id="cartonInput" min="1">
+    <label for="noodleInput">Noodles per carton (y): </label>
+    <input type="number" id="noodleInput" min="1">
+    <br>
+    <br>
+    <button onclick="showArrangeNoodles()">Arrange</button>
+    <div id="arrangeNoodlesResult"></div>
+    <hr style="margin:2em 0;">
+
+    <!-- QUESTION 5 -->
+    <h1>Palindrome Checker</h1>
+    <label for="palindromeInput">Enter a word: </label>
+    <input type="text" id="palindromeInput">
+    <br>
+    <br>
+    <button onclick="showPalindrome()">Check Palindrome</button>
+    <div id="palindromeResult"></div>
+    <hr style="margin:2em 0;">
+
+    <!-- QUESTION 6 -->
+    <h1>Grade Evaluator</h1>
+    <label for="gradeInput">Enter score (0-100): </label>
+    <input type="number" id="gradeInput" min="0" max="100">
+    <br>
+    <br>
+    <button onclick="showGrade()">Evaluate Grade</button>
+    <div id="gradeResult"></div>
+    <hr style="margin:2em 0;">
+
+    <!-- QUESTION 7 -->
+    <h1>Array Statistics</h1>
+    <label for="arrayInput">Enter numbers (comma separated): </label>
+    <input type="text" id="arrayInput" placeholder="e.g. 3,1,5,11,2,9,7">
+    <br>
+    <br>
+    <button onclick="showArrayStats()">Calculate Stats</button>
+    <div id="arrayStatsResult"></div>
+    <hr style="margin:2em 0;">
+
+    <!-- QUESTION 8 -->
+    <h1>Hilda's World Record: Days and Meals</h1>
+    <label for="daysInput">Number of days (X): </label>
+    <input type="number" id="daysInput" min="1">
+    <label for="mealsInput">Meals per day (Y): </label>
+    <input type="number" id="mealsInput" min="1">
+    <br>
+    <br>
+    <button onclick="showCheckDays()">Show Meals</button>
+    <div id="checkDaysResult"></div>
+    <hr style="margin:2em 0;">
+
+    <!-- QUESTION 9 -->
+    <h2>Hilda's Unique Meal Cooking</h2>
+    <label for="mealInput">Meal to add: </label>
+    <input type="text" id="mealInput">
+    <br>
+    <br>
+    <button onclick="showAddMeal()">Add Meal</button>
+    <div id="mealResult"></div>
+
+</body>
+<script src="index.js"></script>
+
+</html>
